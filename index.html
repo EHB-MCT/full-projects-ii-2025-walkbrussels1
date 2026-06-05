@@ -1,11 +1,144 @@
-<!DOCTYPE html>
+<!doctype html>
+<html lang="nl">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Walk Brussels Styleguide</title>
 
-<head>
-  <link href="css/reset.css" rel="stylesheet" />
-  <link href="css/style.css" rel="stylesheet" />
-</head>
-<body>
+		<link rel="stylesheet" href="css/style.css" />
+	</head>
+	<body>
+		<div class="layout">
+			<aside class="sidebar">
+				<h2>Walk Brussels</h2>
 
+				<nav>
+					<ul>
+						<li><a href="#intro">Introductie</a></li>
+						<li><a href="#colors">Kleuren</a></li>
+						<li><a href="#typography">Typografie</a></li>
+						<li><a href="#buttons">Buttons</a></li>
+						<li><a href="#forms">Formulieren</a></li>
+						<li><a href="#steps">Stappen</a></li>
+						<li><a href="#map">Kaart</a></li>
+					</ul>
+				</nav>
+			</aside>
 
-  <script src="js/index.js"></script>
-</body>
+			<main class="content">
+				<section id="intro">
+					<h1>Walk Brussels Styleguide</h1>
+
+					<p>
+						Design system voor de campagne "Genoeg van de troep op de stoep".
+					</p>
+				</section>
+
+				<section id="colors">
+					<h2>Kleuren</h2>
+
+					<div class="color-grid">
+						<div class="color-card yellow">
+							<span>#E65639</span>
+						</div>
+
+						<div class="color-card black">
+							<span>#111111</span>
+						</div>
+
+						<div class="color-card white">
+							<span>#FFFFFF</span>
+						</div>
+
+						<div class="color-card grey">
+							<span>#F4F4F4</span>
+						</div>
+					</div>
+				</section>
+
+				<section id="typography">
+					<h2>Typografie</h2>
+
+					<h1>genoeg van de troep op de stoep</h1>
+
+					<h2>Staat er een obstakel op de stoep?</h2>
+
+					<h3>Melden doe je in 3 stappen</h3>
+
+					<p>
+						Troep is elk voorwerp dat de vrije doorgang op het voetpad
+						belemmert.
+					</p>
+				</section>
+
+				<section id="buttons">
+					<h2>Buttons</h2>
+
+					<div class="button-group">
+						<button class="btn-primary">Meld een obstakel →</button>
+
+						<button class="btn-secondary">← Vorige stap</button>
+					</div>
+				</section>
+
+				<section id="forms">
+					<h2>Formulieren</h2>
+
+					<label>Adres</label>
+
+					<input type="text" placeholder="Voeg een adres toe" />
+
+					<label>Beschrijving</label>
+
+					<textarea placeholder="Beschrijving (optioneel)"> </textarea>
+				</section>
+
+				<section id="steps">
+					<h2>Stappenindicator</h2>
+
+					<div class="steps">
+						<div class="step active">1</div>
+						<div class="step">2</div>
+						<div class="step">3</div>
+					</div>
+				</section>
+
+				<section id="map">
+					<h2>Kaartlegenda</h2>
+
+					<div class="legend">
+						<div class="legend-item">
+							<div class="dot red"></div>
+							Zeer hoge concentratie
+						</div>
+
+						<div class="legend-item">
+							<div class="dot orange"></div>
+							Gemiddelde concentratie
+						</div>
+
+						<div class="legend-item">
+							<div class="dot green"></div>
+							Lage concentratie
+						</div>
+					</div>
+				</section>
+
+				<section>
+					<h2>Campagnevoorbeeld</h2>
+
+					<div class="hero">
+						<h1>genoeg van de troep op de stoep</h1>
+
+						<p>
+							Staat er een obstakel op de stoep? Aarzel niet en laat het ons
+							weten.
+						</p>
+
+						<button class="btn-primary">Meld een obstakel →</button>
+					</div>
+				</section>
+			</main>
+		</div>
+	</body>
+</html>
